@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "peace-in-colors",
+    "name": "Peace in Colors",
+    "icon": "/img/peace-icon.webp",
+    "banner": "/img/peace-banner.webp",
+    "theme": "warm",
+    "genres": ["Educational", "Coloring"],
+    "ageRating": "Everyone",
+    "playUrl": null,
+    "trailer": null,
+    "screenshots": ["/img/peace-banner.webp"],
+    "en": {
+      "tagline": "Color Bible stories, in a quiet corner of calm and joy.",
+      "short": "A gentle Christian coloring game where you bring beloved Bible scenes to life, one calm brushstroke at a time.",
+      "about": [
+        "Peace in Colors is a gentle coloring game built around Bible stories. Pick a scene, choose your colors and fill it in at your own pace, with no timers and no pressure.",
+        "It is made for quiet moments: a few minutes of calm for kids, parents and grandparents alike. Clean, family-friendly and free of violence or dark patterns.",
+        "The full list of scenes will be revealed soon. Join the beta, color early and tell us which stories you want to see next."
+      ],
+      "tags": ["Coloring", "Bible stories", "Relaxing", "Family"],
+      "features": [
+        ["Calm coloring", "No timers, no rush. Just you and the picture."],
+        ["Bible scenes", "Beloved stories ready to be brought to life."],
+        ["Safe for everyone", "Clean, kind and family-friendly."]
+      ]
+    },
+    "ro": {
+      "tagline": "Colorează povești din Biblie, într-un colț de liniște și bucurie.",
+      "short": "Un joc creștin de colorat, blând și liniștit, în care readuci la viață scene biblice îndrăgite, o pensulă calmă la un moment dat.",
+      "about": [
+        "Peace in Colors este un joc de colorat construit în jurul poveștilor biblice. Alegi o scenă, îți alegi culorile și o colorezi în ritmul tău, fără cronometru și fără presiune.",
+        "Este făcut pentru clipele liniștite: câteva minute de pace pentru copii, părinți și bunici deopotrivă. Curat, potrivit pentru familie, fără violență și fără dark patterns.",
+        "Lista completă de scene va fi dezvăluită în curând. Intră în beta, colorează din timp și spune-ne ce povești vrei să vezi mai departe."
+      ],
+      "tags": ["Colorat", "Povești biblice", "Relaxant", "Familie"],
+      "features": [
+        ["Colorat liniștit", "Fără cronometru, fără grabă. Doar tu și desenul."],
+        ["Scene biblice", "Povești îndrăgite, gata să prindă culoare."],
+        ["Sigur pentru toți", "Curat, blând și potrivit pentru familie."]
+      ]
+    }
+  },
+  {
+    "slug": "bounce-up",
+    "name": "BOUNCE UP",
+    "icon": "/img/bounce-icon.webp",
+    "banner": "/img/bounce-banner.webp",
+    "theme": "sky",
+    "genres": ["Arcade", "Casual"],
+    "ageRating": "Everyone",
+    "playUrl": null,
+    "trailer": null,
+    "screenshots": ["/img/bounce-banner.webp"],
+    "en": {
+      "tagline": "One ball. Endless sky. A bundle of mini-games.",
+      "short": "A fast, colorful arcade game: bounce higher, dodge the spikes and unlock a collection of integrated mini-games.",
+      "about": [
+        "BOUNCE UP is a bright arcade adventure built around one simple idea: keep the ball going up. Tap with perfect timing, avoid the spiked walls and climb above the city skyline.",
+        "Beyond the main mode, BOUNCE UP packs several integrated mini-games — each with its own twist on bouncing, timing and reflexes. Quick to learn, hard to put down.",
+        "The full list of mini-games and modes will be revealed soon. Join the beta, play early and tell us what you want to see next."
+      ],
+      "tags": ["Arcade", "Mini-games", "Reflex", "One-tap"],
+      "features": [
+        ["One-tap play", "Simple controls, instant fun."],
+        ["Mini-games inside", "Several bonus games in one app."],
+        ["Beat your best", "Climb higher every single run."]
+      ]
+    },
+    "ro": {
+      "tagline": "O minge. Un cer fără sfârșit. Un pachet de mini-jocuri.",
+      "short": "Un joc arcade rapid și colorat: sari tot mai sus, ferește-te de țepi și deblochează o colecție de mini-jocuri integrate.",
+      "about": [
+        "BOUNCE UP este o aventură arcade luminoasă, construită în jurul unei idei simple: ține mingea mereu în urcare. Atinge ecranul la momentul perfect, evită pereții cu țepi și urcă deasupra orizontului orașului.",
+        "Pe lângă modul principal, BOUNCE UP include mai multe mini-jocuri integrate — fiecare cu propria întorsătură pe tema săriturilor, a timing-ului și a reflexelor. Ușor de învățat, greu de lăsat din mână.",
+        "Lista completă de mini-jocuri și moduri va fi dezvăluită în curând. Intră în beta, joacă din timp și spune-ne ce vrei să vezi mai departe."
+      ],
+      "tags": ["Arcade", "Mini-jocuri", "Reflexe", "Un singur tap"],
+      "features": [
+        ["Joc cu un singur tap", "Controale simple, distracție instant."],
+        ["Mini-jocuri înăuntru", "Mai multe jocuri bonus într-o singură aplicație."],
+        ["Depășește-ți recordul", "Urci mai sus la fiecare rundă."]
+      ]
+    }
+  }
+]

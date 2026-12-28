@@ -1,0 +1,15 @@
+{
+  "name": "rootson-games",
+  "version": "2.0.0",
+  "private": true,
+  "description": "RootsON Games — beta site with live tester feedback (Cloudflare Pages + D1)",
+  "scripts": {
+    "dev": "wrangler pages dev public --d1=DB --binding ADMIN_PASSWORD=parola-locala",
+    "db:local": "wrangler d1 execute rootson-db --local --file=schema.sql",
+    "db:remote": "wrangler d1 execute rootson-db --remote --file=schema.sql",
+    "deploy": "wrangler pages deploy public --project-name rootson-games --branch main"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
