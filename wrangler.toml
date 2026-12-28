@@ -5,4 +5,4 @@ pages_build_output_dir = "./public"
 [[d1_databases]]
 binding = "DB"
 database_name = "rootson-db"
-database_id = "PUNE-AICI-ID-UL-DIN-PASUL-4"
+database_id = "42fa447c-ea3a-4aa7-bf13-ddca04f918c3"
