@@ -18,6 +18,18 @@ export default {
       });
     }
 
-    return env.ASSETS.fetch(request);
+    const res = await env.ASSETS.fetch(request);
+    const hasExtension = /\.[a-z0-9]+$/i.test(url.pathname);
+
+    if (
+      res.status === 404 &&
+      (request.method === "GET" || request.method === "HEAD") &&
+      !hasExtension
+    ) {
+      const indexUrl = new URL("/index.html", url.origin);
+      return env.ASSETS.fetch(new Request(indexUrl.toString(), request));
+    }
+
+    return res;
   },
 };
