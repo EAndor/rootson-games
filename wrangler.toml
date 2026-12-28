@@ -1,5 +1,6 @@
 name = "rootson-games"
 compatibility_date = "2025-09-01"
+main = "src/index.js"
 
 [assets]
 directory = "./public"
