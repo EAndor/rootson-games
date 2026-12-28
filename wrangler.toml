@@ -1,6 +1,10 @@
+Ini, TOML
 name = "rootson-games"
 compatibility_date = "2025-09-01"
-pages_build_output_dir = "./public"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
 
 [[d1_databases]]
 binding = "DB"
