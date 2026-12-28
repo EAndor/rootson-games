@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /admin
-Disallow: /api/
+
+Sitemap: https://rootson-games.andor-eduard1.workers.dev/sitemap.xml
