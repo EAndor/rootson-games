@@ -49,7 +49,7 @@
     "theme": "sky",
     "genres": ["Arcade", "Casual"],
     "ageRating": "Everyone",
-    "playUrl": null,
+    "playUrl": "playUrl": "https://rootson-bounce-up.andor-eduard1.workers.dev/",
     "trailer": "/Trailer/Bounce_up/Bounce_up_Trailer.mp4",
     "screenshots": ["/img/bounce-banner.webp"],
     "en": {
