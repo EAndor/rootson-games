@@ -43,6 +43,20 @@ async function isAdmin(request, env) {
   return safeEqual(sig, await hmac(env, exp));
 }
 
+async function authorizeAdmin(request, env) {
+  if (accessEnabled(env)) {
+    const access = await verifyAccess(request, env);
+    return access ? { ok: true, mode: 'access', email: access.email || null } : { ok: false, status: 403, error: 'access_required' };
+  }
+  if (!env.ADMIN_PASSWORD) {
+    return { ok: false, status: 503, error: 'admin_not_configured' };
+  }
+  return (await isAdmin(request, env))
+    ? { ok: true, mode: 'password', email: null }
+    : { ok: false, status: 401, error: 'unauthorized' };
+}
+
+
 /* ---- tiny rate limiter stored in D1 ---- */
 async function hit(db, key, windowMs, max) {
   const now = Date.now();
@@ -239,7 +253,7 @@ export async function onRequest({ request, env }) {
     }
 
     /* ---------- admin ---------- */
-    let access = null;
+    /*let access = null;
     if (path.startsWith('/api/admin/') && accessEnabled(env)) {
       access = await verifyAccess(request, env);
       if (!access) return json({ error: 'access_required' }, 403);
@@ -249,12 +263,34 @@ export async function onRequest({ request, env }) {
       const rl = await hit(db, 'login:' + (await clientKey(request)), 15 * 60 * 1000, 10);
       if (!rl.ok) return json({ error: 'too_many_requests' }, 429, { 'retry-after': String(rl.retry) });
       let b = {};
+      try { b = await request.json(); } catch { /* empty * / }
+      if (!(await safeEqual(String((b && b.password) || ''), env.ADMIN_PASSWORD))) return json({ error: 'wrong_password' }, 401);
+      return json({ token: await makeToken(env) });
+    }
+    if (path.startsWith('/api/admin/')) {
+      if (!(await isAdmin(request, env))) return json({ error: 'unauthorized' }, 401);*/
+
+        /* ---------- admin ---------- */
+    let adminAuth = null;
+    if (path.startsWith('/api/admin/') && path !== '/api/admin/login') {
+      adminAuth = await authorizeAdmin(request, env);
+      if (!adminAuth.ok) return json({ error: adminAuth.error }, adminAuth.status);
+    }
+    if (method === 'POST' && path === '/api/admin/login') {
+      if (accessEnabled(env)) return json({ error: 'use_cloudflare_access' }, 400);
+      if (!env.ADMIN_PASSWORD) return json({ error: 'admin_not_configured' }, 503);
+      const rl = await hit(db, 'login:' + (await clientKey(request)), 15 * 60 * 1000, 10);
+      if (!rl.ok) return json({ error: 'too_many_requests' }, 429, { 'retry-after': String(rl.retry) });
+      let b = {};
       try { b = await request.json(); } catch { /* empty */ }
       if (!(await safeEqual(String((b && b.password) || ''), env.ADMIN_PASSWORD))) return json({ error: 'wrong_password' }, 401);
       return json({ token: await makeToken(env) });
     }
     if (path.startsWith('/api/admin/')) {
-      if (!(await isAdmin(request, env))) return json({ error: 'unauthorized' }, 401);
+
+    
+
+    
 
       if (method === 'GET' && path === '/api/admin/status') {
         const [ev, pv] = await Promise.all([db.prepare('SELECT COUNT(*) AS n FROM events').first(), db.prepare('SELECT COUNT(*) AS n FROM page_views').first()]);
