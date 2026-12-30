@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin · RootsON Games</title>
+  <link rel="icon" href="/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/" aria-label="RootsON Games"><img src="/img/logo-icon.webp" alt="" width="44" height="44" class="logo"><span class="bn"><span class="r">Roots</span><span class="o">ON</span> <span class="g">Games</span></span></a>
+    <span class="badge-title" id="pageBadge">Admin</span>
+    <div class="top-right">
+      <button class="pill" id="langBtn" type="button">RO</button>
+      <button class="logout" id="logoutBtn" type="button" hidden><span data-i18n="logout">Logout</span>
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></button>
+    </div>
+  </header>
+  <div id="root"></div>
+  <div id="tip" class="tip" role="tooltip" hidden></div>
+  <script src="/admin/admin.js" defer></script>
+</body>
+</html>

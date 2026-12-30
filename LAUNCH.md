@@ -98,3 +98,12 @@ Se deschide pe `http://localhost:8788`, cu parola de admin `parola-locala`.
 ## De avut în vedere
 - **Politică de confidențialitate:** site-ul colectează mesaje și nume opționale, iar Google Play cere un link către politica de confidențialitate pentru aplicații. Merită adăugată o pagină `/privacy` înainte de promovare.
 - **Fără recenzii false:** în versiunea de lansare baza de date pornește goală. Recenziile din previzualizare erau doar demo.
+
+---
+
+## Adăugat: admin securizat + statistici din jocuri
+
+- Securitate admin (Cloudflare Access, gratis): vezi `SECURITY-ADMIN.md`.
+- Conectarea jocurilor la statistici: vezi `GAME-ANALYTICS.md`.
+- După actualizare rulezi din nou `schema.sql` în D1 Console (adaugă tabelele `page_views` și `events`; e sigur de rulat din nou, nu șterge nimic).
+- Adminul este acum la `/admin/` (pagină separată), nu în site.
