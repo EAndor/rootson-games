@@ -295,7 +295,7 @@ export async function onRequest({ request, env }) {
       if (method === 'GET' && path === '/api/admin/status') {
         const [ev, pv] = await Promise.all([db.prepare('SELECT COUNT(*) AS n FROM events').first(), db.prepare('SELECT COUNT(*) AS n FROM page_views').first()]);
         return json({
-          access: accessEnabled(env), accessEmail: access && access.email || null,
+          access: accessEnabled(env), accessEmail: dminAuth && adminAuth.email || null,
           games: GAMES.map((g) => ({ slug: g.slug, name: g.name, trackKey: g.trackKey || null, playUrl: g.playUrl || null })),
           totals: { events: ev.n, pageViews: pv.n },
         });
