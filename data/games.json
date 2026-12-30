@@ -2,6 +2,7 @@
   {
     "slug": "peace-in-colors",
     "name": "Peace in Colors",
+    "trackKey": "453c76b91af8e2d0"
     "icon": "/img/peace-icon.webp",
     "banner": "/img/peace-banner.webp",
     "theme": "warm",
@@ -44,6 +45,7 @@
   {
     "slug": "bounce-up",
     "name": "BOUNCE UP",
+    "trackKey": "24cd3a59871ef60b"
     "icon": "/img/bounce-icon.webp",
     "banner": "/img/bounce-banner.webp",
     "theme": "sky",
